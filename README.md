@@ -59,6 +59,6 @@ lebenslauf-website/
 ## Kontakt
 
 - **Name:** Saidfiasal Khawarin
-- **Standort:** Graz, Österreich
+- **Standort:** Wien/Graz, Österreich
 - **GitHub:** [Failexius](https://github.com/Failexius)
 - **E-Mail:** saidfiasalkhawarin@gmail.com
