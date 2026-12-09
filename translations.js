@@ -57,11 +57,11 @@ const translations = {
     'edu.matura.vwa': 'Pre-scientific thesis: "Cryptocurrencies - Money in the Digital World"',
 
     // Projects
-    'proj.telemetry':
-      '<strong>Telemetry System in Go (in development, learning project)</strong><br>' +
-      'Personal project for monitoring servers and Docker containers: an agent collects system data (CPU, RAM, ' +
-      'storage) and container status and sends it to a central hub, which exposes it via a REST API. ' +
-      'This is giving me my first hands-on experience with Go.',
+    'proj.economy':
+      '<strong>Economy Simulation Game (Java, learning project)</strong><br>' +
+      'Tick-based economy and logistics simulation: production chains, supply routing via Dijkstra\'s ' +
+      'algorithm, automated exports and company solvency checks. Built with Java 21 and Maven, using ' +
+      'object-oriented design (incl. the Strategy pattern) and unit tests.',
     'proj.homelab':
       '<strong>Self-Hosted Homelab (Raspberry Pi &amp; PC)</strong><br>' +
       'Two-node setup: a Raspberry Pi 3B+ handles 24/7 monitoring (Vaultwarden, Uptime Kuma, touchscreen dashboard ' +
