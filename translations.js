@@ -25,8 +25,8 @@ const translations = {
     // Experience
     'job.mcw.title': 'IT Support (Office &amp; Field Service)',
     'job.mcw.meta': 'MCW Vienna | 04/2025',
-    'job.mcw.li1': 'First-level phone support, ticket management and remote maintenance (AnyDesk, TeamViewer)',
-    'job.mcw.li2': 'On-site service in and around Vienna: setup, replacement and troubleshooting of PC workstations',
+    'job.mcw.li1': 'First-level phone support, ticketing and remote maintenance',
+    'job.mcw.li2': 'On-site service: PC setup, replacement and troubleshooting',
 
     'job.bundesheer.title': 'Compulsory Military Service (Role: Clerk)',
     'job.bundesheer.meta': 'Austrian Armed Forces | 09/2024 – 03/2025',
@@ -60,10 +60,13 @@ const translations = {
       '<strong>Self-Hosted Homelab (Raspberry Pi &amp; PC)</strong><br>' +
       'A Raspberry Pi 3B+ handles 24/7 monitoring (Uptime Kuma, touchscreen dashboard with Wake-on-LAN), while ' +
       'a PC (Windows 11 with WSL2) runs more than 20 Docker containers, including Paperless-ngx, Immich, Ollama ' +
-      'and n8n. Remote access only via Tailscale, with no open ports.',
-    'proj.cv':
-      '<strong>Web CV &amp; Portfolio</strong><br>' +
-      'Responsive, bilingual website built with HTML, CSS and JavaScript.',
+      'and n8n. Remote access only via VPN (Tailscale).',
+    'proj.password':
+      '<strong>Password Manager (C# / .NET 10, learning project)</strong><br>' +
+      'Console app with a master password and AES-256 encrypted storage.',
+    'proj.more':
+      '<strong>More:</strong> <a href="https://github.com/Failexius/discord-bot-valorant" target="_blank" rel="noopener">Discord bot</a> ' +
+      '(Python, async, REST API), this web CV (HTML, CSS, JavaScript)',
 
     // Skills
     'skills.certs': 'Certificates:',

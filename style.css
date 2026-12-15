@@ -243,6 +243,10 @@ li {
     margin-bottom: 0.8rem;
 }
 
+.project-item a {
+    color: var(--primary-color);
+}
+
 /* Footer */
 .cv-footer {
     margin-top: 3rem;
