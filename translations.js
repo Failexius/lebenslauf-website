@@ -10,7 +10,7 @@ const translations = {
     'header.subtitle': 'Student of Mobile Software Development (FH JOANNEUM) | Dual from October 2027',
     'header.summary':
       '<strong>I am looking for a partner company for my dual degree:</strong> Wednesday to Friday from October 2027, ' +
-      'gladly earlier as a part-time job or internship. I develop in Java and Python and privately run more than ' +
+      'gladly earlier as a part-time job or internship. I develop in Java and privately run more than ' +
       '20 Docker containers. I also bring a Matura, the Austrian apprenticeship exam in IT systems engineering ' +
       '(taken in a school pilot programme) and IT support experience.',
 
@@ -64,16 +64,17 @@ const translations = {
     'proj.password':
       '<strong>Password Manager (C# / .NET 10, learning project)</strong><br>' +
       'Console app with a master password and AES-256 encrypted storage.',
-    'proj.more':
-      '<strong>More:</strong> <a href="https://github.com/Failexius/discord-bot-valorant" target="_blank" rel="noopener">Discord bot</a> ' +
-      '(Python, async, REST API), this web CV (HTML, CSS, JavaScript)',
+    'proj.cv':
+      '<strong>Web CV (HTML, CSS, JavaScript)</strong><br>' +
+      'Responsive, bilingual website hosted via GitHub Pages.',
 
     // Skills
     'skills.certs': 'Certificates:',
     'skills.dev': 'Development &amp; Databases:',
+    'skills.dev.langs': 'Java; Python &amp; C# (basic knowledge)',
     'skills.dev.sql': 'SQL (MySQL, MariaDB) &amp; relational design',
     'skills.devops': 'DevOps &amp; Systems:',
-    'skills.devops.linux': 'Linux / WSL, System Administration &amp; Networking',
+    'skills.devops.linux': 'Linux command line, WSL &amp; networking',
     'skills.devops.hardware': 'PC Building &amp; Hardware Repair',
     'skills.methods': 'Methods &amp; Tools:',
     'skills.methods.agile': 'Scrum &amp; Requirements Engineering',
