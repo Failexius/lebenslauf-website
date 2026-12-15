@@ -16,7 +16,7 @@ Die Website wird über GitHub Pages bereitgestellt:
 - **Profilbild-Umschaltung:** Dynamischer Wechsel zwischen Casual- und Business-Profilbild per JavaScript (`script.js`) inklusive Preloading beider Bildressourcen.
 - **Druck- und PDF-Optimierung (`@media print`):**
   - Automatisches Umschalten auf das Business-Profilbild vor dem Druck (`beforeprint`) und Wiederherstellen des vorherigen Zustands nach dem Druck (`afterprint`).
-  - Festes A4-Seitenlayout mit 1,5 cm Seitenrändern und Vermeidung unvollständiger Umbrüche (`break-inside: avoid; break-after: avoid;`).
+  - Kompaktes Layout auf einer A4-Seite (Ränder 0,9 cm / 1,2 cm) und Vermeidung unvollständiger Umbrüche (`break-inside: avoid; break-after: avoid;`).
   - Ausblenden interaktiver Steuerelemente im Druckmodus.
 - **Responsives Layout:**
   - Desktop: Zweispaltiges CSS Grid (Hauptspalte für Werdegang, Ausbildung und Projekte; Seitenleiste für Skills, Zertifikate und Kontaktdaten).

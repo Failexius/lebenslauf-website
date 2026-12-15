@@ -438,7 +438,7 @@ li {
     }
 }
 
-/* Print-Styles (@media print) – optimiert auf exakt 2 Seiten */
+/* Print-Styles (@media print) – optimiert auf eine A4-Seite */
 @media print {
   @page {
     size: A4;
@@ -463,7 +463,7 @@ li {
     border-radius: 0 !important;
   }
 
-  #mode-toggle-btn, button, .no-print, br {
+  #mode-toggle-btn, button, .no-print {
     display: none !important;
   }
 
@@ -473,8 +473,8 @@ li {
   }
 
   #profile-img, .profile-pic {
-    width: 76px !important;
-    height: 76px !important;
+    width: 68px !important;
+    height: 68px !important;
     margin-bottom: 0.2rem !important;
   }
 
@@ -513,12 +513,12 @@ li {
   .main-column {
     display: block !important;
     float: left;
-    width: 57%;
+    width: 61%;
   }
   .sidebar-column {
     display: block !important;
     float: right;
-    width: 38%;
+    width: 35%;
   }
 
   .main-column > section {
