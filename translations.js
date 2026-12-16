@@ -78,7 +78,7 @@ const translations = {
     'skills.devops.hardware': 'PC Building &amp; Hardware Repair',
     'skills.methods': 'Methods &amp; Tools:',
     'skills.methods.agile': 'Scrum &amp; Requirements Engineering',
-    'skills.methods.ai': 'AI-Assisted Development (Antigravity, Claude)',
+    'skills.methods.ai': 'AI-Assisted Development (Claude Code)',
 
     // Languages & Mobility
     'lang.de': '<strong>German:</strong> Native speaker',
